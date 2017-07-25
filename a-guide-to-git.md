@@ -25,8 +25,6 @@ Of course, it can get tricky with a lot of people making changes at the same tim
 
 # how to use it
 
-## step 1: make some changes on a new branch 
-
 ### pull down updates
 
 Start off by "pulling" down the most recent version of master. Git doesn't automatically sync like Google Drive, so you do this manually with the following command: `git pull origin master` 

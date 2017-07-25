@@ -1,20 +1,16 @@
 # Step 1: Make some changes on a new branch
 
-1. Always update your local copy of the project with the most up-to-date version on GitHub.
-
-`git pull origin master`
+1. Always update your local copy of the project with the most up-to-date version on GitHub: `git pull origin master`
 
 When you do make changes, do this on your own branch, not on master.
 
-2. Make a new branch and change to it with:
+2. Make a new branch and change to it with: `git checkout -b <nameOfBranch>`
 
-`git checkout -b <nameOfBranch>`
-
-(Optional): list branches with: `git branch`, change branches with: `git checkout <nameOfBranch>`
+> (Optional): list branches with: `git branch`, change branches with: `git checkout <nameOfBranch>`
 
 3. Make some changes. 
 
-(Optional): list any files you've modified with: `git st` (short for `git status`), look at specific changes you've made to these files with: `git diff`
+> (Optional): list any files you've modified with: `git st` (short for `git status`), look at specific changes you've made to these files with: `git diff`
 
 4. Run `yarn lint` to check for syntax/spelling/spacing errors. Fix any errors (or ask Brian).
 

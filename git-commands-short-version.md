@@ -16,9 +16,7 @@ When you do make changes, do this on your own branch, not on master.
 
 5. Run `yarn test` to make sure all unit tests pass. Fix any errors.
 
-6. Add your changed files to the staging area
-
-`git add <nameOfFile>`
+6. Add your changed files to the staging area: `git add <nameOfFile>`
 
 7. Commit these changes with a message: `git commit -m "message goes here"`
 

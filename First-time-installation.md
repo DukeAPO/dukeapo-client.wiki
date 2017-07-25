@@ -14,11 +14,18 @@ You can look up entire sheets of these (they're super useful) but here's a few t
 
 `ls` - lists what files are in your current folder
 `open .` - opens the current folder in Finder 
+
 `cd <name of folder>` - changes directory (ie folder) to whatever you specify
+
 `cd ../` - changes directory to the parent folder (whatever folder is holding the one you're in now)
+
 `cd` - goes to the root (highest) directory that contains all folders on your computer
+
 `mkdir <name of folder>` - makes a new folder with desired name
+
 `cat <text file>` - prints the contents of a text file in the Terminal
+
+`rm <name of file>` - deletes a file
 
 ### Clone (download) the project
 

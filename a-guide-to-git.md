@@ -63,6 +63,8 @@ Basically, the process is:
 2. Add the changes to the staging area
 3. Commit these staged changes to our shared history
 
+![git flow](http://i.imgur.com/6Zd7Bth.png)
+
 So you already did (1) by changing stuff. On to (2):
 
 ### adding changes
